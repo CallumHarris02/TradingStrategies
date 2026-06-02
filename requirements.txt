@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+statsmodels
+scikit-learn
+cvxpy
+matplotlib
+python-binance
+pandas-datareader
+pyarrow
+jupyter
